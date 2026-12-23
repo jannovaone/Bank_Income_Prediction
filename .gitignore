@@ -1,0 +1,32 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Confidential data
+dataset*.csv
+data/
+
+# Trained models
+*.pkl
+*.joblib
+*.cbm
+
+# Training logs
+catboost_info/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
